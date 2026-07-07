@@ -1,4 +1,4 @@
-# Check Point SMB stats fetcher
+## Check Point SMB stats fetcher
 
 Small Python utility to fetch CPU and memory stats from a Check Point SMB appliance using the Web API.
 
