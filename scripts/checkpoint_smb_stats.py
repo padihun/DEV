@@ -4,7 +4,7 @@
 Tries the Check Point Web API login at /web_api/login first and fetches
 CPU/memory via the Check Point Web API.
 
-Dependencies: requests
+Dependencies: request
 """
 from __future__ import annotations
 
